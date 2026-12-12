@@ -4,7 +4,7 @@
       "key": "aiyifan_api",
       "name": "🌏 爱壹帆 (海外)",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797024707643",
+      "api": "https://zoe.im/tvbox/sites/aiyifan/spider.js?v=f5a26a1a&t=1797106512210",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -18,19 +18,10 @@
       ]
     },
     {
-      "key": "bfzy",
-      "name": "🔥 暴风",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "ddys",
       "name": "🎞 低端影视",
       "type": 3,
-      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797024707644",
+      "api": "https://zoe.im/tvbox/sites/ddys/spider.js?v=6e848abf&t=1797106512211",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -43,10 +34,10 @@
       ]
     },
     {
-      "key": "ffzy",
-      "name": "⚡ 非凡资源",
+      "key": "guangsu",
+      "name": "💫 光速",
       "type": 1,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -70,10 +61,82 @@
       "filterable": 1
     },
     {
+      "key": "ikun",
+      "name": "🐔 爱坤",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jinying",
+      "name": "🦅 金鹰",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "liangzi",
       "name": "🔬 量子",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "modu",
+      "name": "🌃 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "niuniu",
+      "name": "🐮 牛牛",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "shandian",
+      "name": "🌩 闪电",
+      "type": 1,
+      "api": "https://sdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "uku",
+      "name": "🐧 U酷",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "wujin",
+      "name": "🌀 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "yaya",
+      "name": "🐤 丫丫",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -761,14 +824,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "http://154.12.90.7:86/api.php/app/"
-    },
-    {
-      "key": "Ikun资源",
-      "name": "Ikun资源(切片)",
-      "type": 0,
-      "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1
     },
     {
       "key": "douban",
@@ -1949,6 +2004,15 @@
       "changeable": 1
     },
     {
+      "name": "🎉┃影视┃哔哩",
+      "key": "BiliYs",
+      "type": 3,
+      "api": "csp_BiliYsAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
       "name": "🎉┃合集┃哔哩",
       "key": "BiliHeji",
       "type": 3,
@@ -2172,7 +2236,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261208】🐮",
+      "name": "🐮【更新日期:20261213】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -2835,15 +2899,6 @@
       "style": {
         "type": "list"
       }
-    },
-    {
-      "key": "biliys",
-      "name": "🅱哔哩┃影视🅱",
-      "type": 3,
-      "api": "csp_BiliYsGuard",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "bilibili",
@@ -3956,7 +4011,7 @@
       "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
     }
   ],
-  "last_updated": "2026-12-12T05:21:15.515982+00:00",
+  "last_updated": "2026-12-12T21:43:55.605687+00:00",
   "upstream_count": 28,
-  "source_count": 381
+  "source_count": 387
 }
